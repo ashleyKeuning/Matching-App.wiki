@@ -6,7 +6,7 @@ De matching help mensen met het vinden van een trainingspartner.
 Naast het samen trainen support je elkaar ook buiten de gym, met bijvoorbeeld voeding.
 
 ## Target audience:
-De doelgroep van de matching is zijn mensen tussen de 18 en 50 jaar, mensen die actief bezig zijn met sporten, met name fitness.
+De doelgroep van de matching is zijn mensen tussen de 18 en 40 jaar, mensen die actief bezig zijn met sporten, met name fitness.
 The match is gevonden wanneer deze personen de zelfde of vergelijkbare doelen en motivatie hebben.
 
 ## Jobstories:
