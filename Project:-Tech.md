@@ -15,11 +15,13 @@ The match is gevonden wanneer deze personen de zelfde of vergelijkbare doelen en
 *  Wanneer ik een persoon heb gevonden wil ik zijn/haar profiel bekijken zodat ik meer te weten kom over deze persoon.
 *  Wanneer ik een match niet meer van toepassing is wil ik deze kunnen verwijderen om zo een betere overzicht te hebben.
 *  Wanneer ik met een persoon wil chatten een ingebouwde vraag (een reeks opties) waarmee ik een gesprek kan beginnen om het minder awkward te maken.
+*  wanneer ik opzoek ben, wil ik aanbevelingen krijgen zodat het zoeken of het krijgen van een match makkelijker is
 
 ## Chosen job story:
-Wanneer ik opzoek ben naar mensen wil ik ze kunnen filteren zodat ik de juiste match kan vinden.
+*  Wanneer ik opzoek ben naar mensen wil ik ze kunnen filteren zodat ik de juiste match kan vinden.
+*  wanneer ik opzoek ben, wil ik aanbevelingen krijgen zodat het zoeken of het krijgen van een match makkelijker is
 
-Reason: omdat dit een van de belangrijkste interacties in de app is om een match te vinden
+ik weet nog niet welke van de 2 ik wil uitwerken
 
 
 ## Requirement list:
