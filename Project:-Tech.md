@@ -33,5 +33,6 @@ ik weet nog niet welke van de 2 ik wil uitwerken
 *  De optie om mensen te liken of te skippen
 *  Aanbevelingen 
 
-
+### code van de tutorial.sh 
+YXNobGV5S2V1bmluZwo=
 
