@@ -1,5 +1,3 @@
-concept 
-
 # Matching app
 ## Concept: 
 De matching help mensen met het vinden van een trainingspartner.
