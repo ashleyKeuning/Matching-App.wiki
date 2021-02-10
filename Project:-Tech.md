@@ -31,6 +31,9 @@ ik weet nog niet welke van de 2 ik wil uitwerken
 *  De optie om mensen te liken of te skippen
 *  Aanbevelingen 
 
+##wireframe
+[link naar wireframe image ](https://github.com/ashleyKeuning/Matching-App/blob/main/wireframe%20van%20matching%20app.png)
+
 ### code van de tutorial.sh 
 YXNobGV5S2V1bmluZwo=
 
