@@ -32,8 +32,7 @@ ik weet nog niet welke van de 2 ik wil uitwerken
 *  Aanbevelingen 
 
 ## Wireframe
-[link naar wireframe image ](https://github.com/ashleyKeuning/Matching-App/blob/main/wireframe%20van%20matching-app%20(new).png![wireframe](https://github.com/ashleyKeuning/Matching-App/blob/main/wireframe%20van%20matching-app%20(new).png))
-
+![wireframe](https://github.com/ashleyKeuning/Matching-App/blob/main/wireframe%20van%20matching-app%20(new).png)
 ### code van de tutorial.sh 
 YXNobGV5S2V1bmluZwo=
 
