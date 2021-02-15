@@ -16,10 +16,7 @@ The match is gevonden wanneer deze personen de zelfde of vergelijkbare doelen en
 *  wanneer ik opzoek ben, wil ik aanbevelingen krijgen zodat het zoeken of het krijgen van een match makkelijker is
 
 ## Chosen job story:
-*  Wanneer ik opzoek ben naar mensen wil ik ze kunnen filteren zodat ik de juiste match kan vinden.
-*  wanneer ik opzoek ben, wil ik aanbevelingen krijgen zodat het zoeken of het krijgen van een match makkelijker is
-
-ik weet nog niet welke van de 2 ik wil uitwerken
+*  wanneer ik opzoek ben, wil ik aanbevelingen (daily matches) krijgen zodat het zoeken of het krijgen van een match makkelijker is
 
 
 ## Requirement list:
