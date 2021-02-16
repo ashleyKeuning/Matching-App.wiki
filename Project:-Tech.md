@@ -28,9 +28,8 @@ The match is gevonden wanneer deze personen de zelfde of vergelijkbare doelen en
 *  De optie om mensen te liken of te skippen
 *  Aanbevelingen 
 
-## Wireframe
+## Plan of action
 
-![wireframe](https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/wireframe%20van%20matching-app%20(new).png)
 ### code van de tutorial.sh 
 YXNobGV5S2V1bmluZwo=
 
