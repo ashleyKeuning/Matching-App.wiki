@@ -2,7 +2,7 @@
 - [introduction](https://github.com/ashleyKeuning/Matching-App/wiki)
 
 ## Research 
-- Competitie analyses
+- Competive analyses
 - User Intentions
 - Insights
 
