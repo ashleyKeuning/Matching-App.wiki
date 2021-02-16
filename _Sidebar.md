@@ -7,10 +7,10 @@
 - Insights
 
 ## Concept
-- Persona
-- [Ideas & concept](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
+- [Concept](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
 - [Job Stories](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
-- [First ideas (wireframe)](https://github.com/ashleyKeuning/Matching-App/wiki/Wireframe-(first-idea))
+- [Persona](https://github.com/ashleyKeuning/Matching-App/wiki/Persona)
+- [Wireframe (first idea)](https://github.com/ashleyKeuning/Matching-App/wiki/Wireframe-(first-idea))
 - Interface 
 - Design & Styling
 
