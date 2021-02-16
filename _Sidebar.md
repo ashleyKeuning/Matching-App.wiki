@@ -7,7 +7,6 @@
 - Interface 
 - Design & Styling
 
-# [Frontend Development](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend-Development)
-
-- [Frontend Development Studies](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend-development-Studies)
-# [Backend Development](https://github.com/ashleyKeuning/Matching-App/wiki/Backend-Development)
+# Studies
+- [Progressive Enhancement](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend-development-Studies)
+- Eloquent Javascript Studies
