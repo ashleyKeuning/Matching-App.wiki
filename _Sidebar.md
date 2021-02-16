@@ -8,6 +8,8 @@
 - Interface 
 - Design & Styling
 
+## Configuration
+
 ## Server 
 - Template Engine 
 - Database Structure
