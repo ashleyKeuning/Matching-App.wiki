@@ -5,7 +5,7 @@
 - Competive analyses
 - User Intentions
 - Insights
-[rg](https://github.com/ashleyKeuning/Matching-App/wiki/dfgw)
+
 
 ## Concept
 - [Concept](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
