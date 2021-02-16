@@ -22,7 +22,7 @@
 
 ## Studies
 - [Progressive Enhancement](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend-development-Studies)
-- Eloquent Javascript Studies
+- [Eloquent JavaScript Studies](https://github.com/ashleyKeuning/Matching-App/wiki/Eloquent-JavaScript-Studies)
 
 ## Meta
 - Feedback
