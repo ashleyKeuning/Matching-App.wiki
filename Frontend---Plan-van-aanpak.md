@@ -38,7 +38,11 @@ _Deze persoon te liken (deze persoon ziet dan dat je hem of haar heb geliked_
 * Foto’s
 
 ## CSS design
-Zie stylesheet en wireframe 
+### style sheet
+![stylesheet](https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/Stylesheet%20(voorlopig).png)
+
+### wireframe
+![wireframe](https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/Wireframe%20(newest).png)
  
 **losse annotaties**
 * De buttons/interacties hebben kleur #E86E61
