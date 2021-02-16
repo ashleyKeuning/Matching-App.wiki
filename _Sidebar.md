@@ -10,7 +10,7 @@
 - Persona
 - [Ideas & concept](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
 - [Job Stories](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
-- First ideas (wireframe)
+- [First ideas (wireframe)](https://github.com/ashleyKeuning/Matching-App/wiki/Wireframe-(first-idea))
 - Interface 
 - Design & Styling
 
