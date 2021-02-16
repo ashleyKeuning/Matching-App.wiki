@@ -8,3 +8,18 @@
 
 ### Chosen job story
 * Wanneer ik de app open wil ik dagelijkse aanbevelingen krijgen (daily matches) om zo snel een match te vinden.
+
+## requirement list 
+* De applicatie moet zonder problemen gebruikt kunnen worden
+* De gebruiker moet een profiel kunnen aanmaken en bewerken.
+* De gebruiker moet een foto/video kunnen versturen.
+* De gebruiker moet push notificaties krijgen.
+* De gebruiker moet 
+* De optie om mensen te liken of te skippen
+* Aanbevelingen
+
+
+code van tutorial.sh
+Code: YXNobGV5S2V1bmluZwo=. 
+
+
