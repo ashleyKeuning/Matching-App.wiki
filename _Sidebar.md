@@ -1,7 +1,11 @@
-# [Home](https://github.com/ashleyKeuning/Matching-App/wiki)
-- [Project:tech](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
+# Matching-App
+- [introduction](https://github.com/ashleyKeuning/Matching-App/wiki)
+## Concept
+- [Ideas & concept](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
 - [Job Stories](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
-
+- Requirements
+- Interface 
+- Design & Styling
 
 # [Frontend Development](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend-Development)
 
