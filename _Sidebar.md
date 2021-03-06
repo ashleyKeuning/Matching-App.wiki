@@ -12,9 +12,10 @@
 
 ## Configuration
 
-## Server 
+## Research 
 - Template Engine 
 - Database Structure
+- Text editors, formatters and linters 
 
 ## Studies Front-end
 - [Progressive Enhancement](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend-development-Studies)
