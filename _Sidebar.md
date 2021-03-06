@@ -11,7 +11,7 @@
 - Design & Styling
 
 ## Configuration
-- installing the app
+- [Installing the app](https://github.com/ashleyKeuning/Matching-App/wiki/installing-the-app) 
 
 
 ## Research 
