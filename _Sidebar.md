@@ -18,7 +18,7 @@
 ## Research 
 - Template Engine 
 - Database Structure
-- Text editors, formatters and linters 
+- [Text editors, formatters and linters](https://github.com/ashleyKeuning/Matching-App/wiki/Text-editors,-formatters-and-linters) 
 - [Git and CLI](https://github.com/ashleyKeuning/Matching-App/wiki/Git-and-CLI-studies) 
 
 ## Studies Front-end
