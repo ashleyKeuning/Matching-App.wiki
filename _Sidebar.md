@@ -11,6 +11,8 @@
 - Design & Styling
 
 ## Configuration
+- installing the app
+
 
 ## Research 
 - Template Engine 
