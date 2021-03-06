@@ -1,12 +1,6 @@
 # Matching-App
 - [introduction](https://github.com/ashleyKeuning/Matching-App/wiki)
 
-## Research 
-- Competitive analyses
-- User Intentions
-- Insights
-
-
 ## Concept
 - [Concept](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
 - [Job Stories](https://github.com/ashleyKeuning/Matching-App/wiki/Jobstories)
