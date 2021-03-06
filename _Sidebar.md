@@ -24,6 +24,3 @@
 - [Eloquent JavaScript Studies](https://github.com/ashleyKeuning/Matching-App/wiki/Eloquent-JavaScript-Studies)
 - Scope
 - Context
-
-## Meta
-- Feedback
