@@ -16,9 +16,11 @@
 - Template Engine 
 - Database Structure
 
-## Studies
+## Studies Front-end
 - [Progressive Enhancement](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend-development-Studies)
 - [Eloquent JavaScript Studies](https://github.com/ashleyKeuning/Matching-App/wiki/Eloquent-JavaScript-Studies)
+- Scope
+- Context
 
 ## Meta
 - Feedback
