@@ -7,6 +7,7 @@
 - [Persona](https://github.com/ashleyKeuning/Matching-App/wiki/Persona)
 - [Plan of Action](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend---Plan-van-aanpak)
 - [Wireframe (first idea)](https://github.com/ashleyKeuning/Matching-App/wiki/Wireframe-(first-idea))
+- [Requirement lists](https://github.com/ashleyKeuning/Matching-App/wiki/Requirement-list)
 - Interface 
 - Design & Styling
 
