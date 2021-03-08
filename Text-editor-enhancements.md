@@ -1,4 +1,4 @@
-## text editors 
+
 
 ### Ik heb mijn text editor ingesteld naar mijn voorkeuren.
 
