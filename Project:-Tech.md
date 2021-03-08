@@ -1,9 +1,10 @@
 # Matching app
-## Concept: 
+### Concept 
 
 ### Fit-together
-Een app dat mensen helpt met het vinden van een trainingspartner.
-Het doel is om samen te trainen, op fitness gefocust, maar ook buiten de sportschool, bijvoorbeeld met voeding.
+Fit-Together is an app that helps you find the best training partner, you'll be getting matched with people based on your preferences and goals, nearby. To train together, whether it's in a gym or outside and help each with nutrition and planning. So the both of you can work, help and support each other on your goals An app that helps you find the best training partner nearby
 
-Het doel van de app is om een partner te vinden die dezelfde doelen en voorkeuren hebben als jij, om samen de ‘fitness journey’ aan te gaan, door elkaar te helpen en supporten.
+### How does it work
+
+the feature I worked on is the daily recommendations, this works as follows. Every day you will receive between 5 and 10 recommendations of people based on your preferences and goals. You can either skip or like these people. When you like a person, the app will save the profile on a list that you can find in the dumbell icon at the top left of your screen. So you can make contact with this person later on.
 
