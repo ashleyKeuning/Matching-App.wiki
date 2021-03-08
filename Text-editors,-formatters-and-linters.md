@@ -26,10 +26,10 @@ in de terminal in de nano .bash_profile te typen
 
 ![terminal view changes](https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/terminal%20changes.png)
 
-##linters 
+## linters 
 
 ik heb eilint gedownload
 
 
-##formatters 
+## formatters 
 ik heb prettier gedownload als devdependencie op mijn laptop
