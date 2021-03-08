@@ -19,7 +19,7 @@
 - Template Engine 
 - Database Structure
 - [Text Editor enhancements](https://github.com/ashleyKeuning/Matching-App/wiki/Text-editor-enhancements)
-- [Formatters and linters](https://github.com/ashleyKeuning/Matching-App/wiki/Text-editors,-formatters-and-linters) 
+- [Formatters and linters](https://github.com/ashleyKeuning/Matching-App/wiki/Formatters-and-linters) 
 - [Git and CLI](https://github.com/ashleyKeuning/Matching-App/wiki/Git-and-CLI-studies) 
 
 ## Studies Front-end
