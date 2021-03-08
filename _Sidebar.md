@@ -9,7 +9,7 @@
 - [Plan of Action](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend---Plan-van-aanpak)
 - [Wireframe (first idea)](https://github.com/ashleyKeuning/Matching-App/wiki/Wireframe-(first-idea))
 - [Requirement lists](https://github.com/ashleyKeuning/Matching-App/wiki/Requirement-list)
-- Interface 
+- [Interface](https://github.com/ashleyKeuning/Matching-App/wiki/interface-gecodeerd)
 
 ## Configuration
 - [Installing the app](https://github.com/ashleyKeuning/Matching-App/wiki/installing-the-app) 
