@@ -15,21 +15,37 @@ Ik heb deze artikel gelezen https://www.oprahmag.com/life/relationships-love/g29
 
 #### over REALU 
 realu is een app willen de makers van REALU dat je je telefoon neerlegt. De app is een portaal naar de echte wereld en koppelt je aan vrienden waar je ook bent, op basis van activiteitsvoorkeuren.
-_de app is alleen niet beschikbaar in Nederland_
+
+_De app is alleen niet beschikbaar in Nederland_
 
 ## Meetup
 
 #### over meetup
-envoudige manier om lid te worden van een gelijkgestemde sociale kring en matcht mensen op basis van hun gedeelde interesses. 
+**Meetup** is een app waar je mensen kan ontmoeten met gelijke interesse, je kunt lid worden van een sociale kring. 
+Het matcht op basis van gedeelde interesses.
 
 #### de app 
+Ik heb de app even snel bekeken en het lijkt me een leuke app om te gebruiken voor als ik mee wil doen met verschillende activiteiten in de buurt en om nieuwe mensen te leren kennen.
+
+![meetup app](https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/meetup1.jpeg)
 
 
 ## atleto 
 
 #### over atleto
-Atleto weet dit en matcht fitnessduivels op basis van hun locatie, vaardigheidsniveau en trainingsfrequentie. Via de app kun je lid worden van een bestaande groep (softbalteam, hardloopclub) of een eigen sportactiviteit organiseren. En wie weet? Misschien vind je de droomtrainingmaatje.
+
+**Atleto** is een app dat je helpt met het zoeken van een trainingspartner, op basis van locatie, vaardigheidsniveau en trainingsfrequentie. je kan lid worden van een bestaande groep of je eigen sportactiviteit organiseren.
 
 #### de app 
+**bij atleto kan je vrienden toevoegen via je adressen boek**
 
+![atleto](https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/atleto4.jpeg)
+
+**je kan je sport intresses aanpassen**
+
+![atleto](https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/atleto1.jpeg)
+
+**profiel pagina**
+
+![atleto](https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/atleto5.jpeg)
 
