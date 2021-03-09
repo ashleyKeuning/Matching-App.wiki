@@ -36,5 +36,5 @@ Create a .env in your matching-app dictionary via your text editor and paste the
 ``` bash
 mongodb+srv://ashley:<password>@cluster0.le4yq.mongodb.net/myFirstDatabase?retryWrites=true&w=majority 
 ```
-enter your password inside the <> and replace "myFirstDatabase with the database name "profielen"
+enter your password inside the <> and remove the <> and replace "myFirstDatabase with the database name "profielen"
 
