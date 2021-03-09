@@ -4,7 +4,7 @@
 ## Concept
 - [Concept](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
 - [Job Stories](https://github.com/ashleyKeuning/Matching-App/wiki/Jobstories)
-- Competitive analyses
+- [Competitive analyses](https://github.com/ashleyKeuning/Matching-App/wiki/Competitive-analyses)
 - [Persona](https://github.com/ashleyKeuning/Matching-App/wiki/Persona)
 - [Plan of Action](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend---Plan-van-aanpak)
 - [Wireframe (first idea)](https://github.com/ashleyKeuning/Matching-App/wiki/Wireframe-(first-idea))
