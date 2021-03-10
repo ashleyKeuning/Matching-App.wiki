@@ -27,3 +27,8 @@ In de braces is een lijst met properties.
 
 Mutability: waardes in een string, numbers and booleans kunnen nooit veranderd worden maar waardes in een object wel. Een specifieke string value kan nooit veranderen.
 With objects, there is a difference between having two references to the same object and having two different objects that contain the same properties.
+
+***
+
+bron:
+Data Structures: Objects and Arrays :: Eloquent JavaScript. (z.d.). eloquentjavascript. https://eloquentjavascript.net/04_data.html 
