@@ -37,5 +37,5 @@
 - Chapter 5
 - [Chapter 13](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-13:-Javascript-and-the-browser)
 - [Chapter 14](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-14:-The-Document-Object-Model)
-- Chapter 15
+- [Chapter 15](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-15:-Handling-events)
 - Chapter 18
