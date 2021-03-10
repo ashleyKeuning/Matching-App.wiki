@@ -30,3 +30,9 @@ _overige events_
 - Load events
 - Event loop
 - Timers 
+
+
+***
+
+Bron: Handling Events :: Eloquent JavaScript. (z.d.). eloquentjavascript. Geraadpleegd op 17 februari 2021, van https://eloquentjavascript.net/15_event.html
+
