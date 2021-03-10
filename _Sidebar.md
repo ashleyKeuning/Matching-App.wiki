@@ -38,4 +38,4 @@
 - [Chapter 13](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-13:-Javascript-and-the-browser)
 - [Chapter 14](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-14:-The-Document-Object-Model)
 - [Chapter 15](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-15:-Handling-events)
-- Chapter 18
+- [Chapter 18](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-18:-HTTP-and-Forms)
