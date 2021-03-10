@@ -25,8 +25,16 @@
 - Clean coding 
 - Deploying 
 
-## Studies Front-end
-- [Progressive Enhancement](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend-development-Studies)
-- [Eloquent JavaScript Studies](https://github.com/ashleyKeuning/Matching-App/wiki/Eloquent-JavaScript-Studies)
+## Front-end Studies
 - Scope
 - Context
+- Closure
+- Hoisting 
+
+## Eloquent JavaScript Studies
+- [Chapter 4](https://github.com/ashleyKeuning/Matching-App/wiki/Eloquent-JavaScript-Studies)
+- Chapter 5
+- Chapter 13
+- Chapter 14
+- Chapter 15
+- Chapter 18
