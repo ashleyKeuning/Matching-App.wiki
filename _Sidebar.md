@@ -34,7 +34,7 @@
 
 ## Eloquent JavaScript Studies
 - [Chapter 4](https://github.com/ashleyKeuning/Matching-App/wiki/Eloquent-JavaScript-Studies)
-- Chapter 5
+- [Chapter 5](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-5:-Higher-Order-functions)
 - [Chapter 13](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-13:-Javascript-and-the-browser)
 - [Chapter 14](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-14:-The-Document-Object-Model)
 - [Chapter 15](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-15:-Handling-events)
