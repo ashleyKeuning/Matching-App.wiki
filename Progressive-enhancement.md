@@ -2,6 +2,8 @@
 
 Progressive enhancement is een methode waarmee developers zich kunnen focussen op het bouwen van de beste websites. Je begint dus met de basis, (de HTML) en het dan vervolgens verbeteren door het te stijlen, (micro)interacties, states etc. Bij te voegen wanneer je weet dat een bepaalde bezoekende ‘user-agents’ de ervaring aankunnen.
 
+Het geeft ons een basis gebruikerservaring tussen browsers voor een goede stabiliteit en basis.
+
 Het is een soort reis van eenvoud naar complexiteit, je kan het zo moeilijk of zo enhancement mogelijk maken. Het is een manier om potentiële uitgangs punten te bestrijden, je hebt altijd een basis om op terug te vallen.
 
 Progressive enhancement past goed bij de principe van “vroeg vrijgeven, vaak vrijgeven”, door een goede basis te hebben en dit laten werken, kun je later meer dingen toevoegen, de “enhancement”
@@ -10,11 +12,15 @@ Het eindresultaat is erg aantrekkelijk, door van te voren in te plannen, een soo
 Het bestaat uit een soort van lagen, waarbij elke laag zich voortbouwt op de vorige laag om de interactie op de website te verbeteren.
 De lagen bestaan uit:
 
-HTML: dit is zegeaar het skelet van de website, de inhoud, navigatie, afbeeldinge/videos etc.
+Basisinhoud moet toegankelijk zijn voor alle webbrowsers
+De basisfunctionaliteit moet toegankelijk zijn voor alle webbrowsers
+HTML: dit is zegeaar het skelet van de website, de inhoud, navigatie, afbeeldingen/videos etc.
 CSS: dit geeft de HTML elementen stijl, het geeft visualisatie
 Javascript dit geeft de gebruikers een verbeterde gebruikers ervaring.
+De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd 
 
 ***
 
-Bron:
-Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/ 
+Bronnen 
+- Progressive Enhancement: What It Is, And How To Use It? (2009, 22 april). Smashing Magazine. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/ 
+- freeCodeCamp.org. (2018, 7 november). What is Progressive Enhancement, and why it matters. https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
