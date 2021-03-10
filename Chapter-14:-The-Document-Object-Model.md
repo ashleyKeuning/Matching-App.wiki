@@ -9,4 +9,4 @@ Attributes: attributen wordt gebruikt om je property in javascript dezelfde naam
 
 ***
 
-The Document Object Model :: Eloquent JavaScript. (z.d.). eloquentjavascript. Geraadpleegd op 10 februari 2021, van https://eloquentjavascript.net/14_dom.html 
+Bron: The Document Object Model :: Eloquent JavaScript. (z.d.). eloquentjavascript. Geraadpleegd op 10 februari 2021, van https://eloquentjavascript.net/14_dom.html 
