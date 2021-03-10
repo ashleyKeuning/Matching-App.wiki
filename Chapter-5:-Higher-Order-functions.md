@@ -32,3 +32,7 @@ console.log(filter(SCRIPTS, script => script.living));
 ```
 
 
+***
+
+bron: JavaScript and the Browser :: Eloquent JavaScript. (z.d.). eloquentjavascript. Geraadpleegd op 10 februari 2021, van https://eloquentjavascript.net/13_browser.html
+
