@@ -34,7 +34,7 @@
 ## Eloquent JavaScript Studies
 - [Chapter 4](https://github.com/ashleyKeuning/Matching-App/wiki/Eloquent-JavaScript-Studies)
 - Chapter 5
-- Chapter 13
+- [Chapter 13](https://github.com/ashleyKeuning/Matching-App/wiki/Chapter-13:-Javascript-and-the-browser)
 - Chapter 14
 - Chapter 15
 - Chapter 18
