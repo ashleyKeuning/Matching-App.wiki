@@ -31,4 +31,4 @@ With objects, there is a difference between having two references to the same ob
 ***
 
 bron:
-Data Structures: Objects and Arrays :: Eloquent JavaScript. (z.d.). eloquentjavascript. https://eloquentjavascript.net/04_data.html 
+Data Structures: Objects and Arrays :: Eloquent JavaScript. (z.d.). eloquentjavascript. Geraadpleegd op 10 februari 2021, van  https://eloquentjavascript.net/04_data.html 
