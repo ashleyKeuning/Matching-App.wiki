@@ -6,3 +6,7 @@ DOM is basically een boom met veel takken, elk element heeft een parentNode die 
 You could move anywhere in the tree using just these parent and child links. But JavaScript also gives you access to a number of additional convenience links. The firstChild and lastChild properties point to the first and last child elements or have the value null for nodes without children.
 
 Attributes: attributen wordt gebruikt om je property in javascript dezelfde naam te geven. Om zo meer informatie over die element te geven. (Classes)
+
+***
+
+The Document Object Model :: Eloquent JavaScript. (z.d.). eloquentjavascript. Geraadpleegd op 10 februari 2021, van https://eloquentjavascript.net/14_dom.html 
