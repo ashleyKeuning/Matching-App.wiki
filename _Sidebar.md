@@ -30,6 +30,7 @@
 - Context
 - Closure
 - Hoisting 
+- Progressive enhancement 
 
 ## Eloquent JavaScript Studies
 - [Chapter 4](https://github.com/ashleyKeuning/Matching-App/wiki/Eloquent-JavaScript-Studies)
