@@ -18,3 +18,8 @@ Communicatie tussen client en server-side javascript kan door remote procedure.
 **Security en https** 
 Om data veiliger te maken is er een https protocol, S staat voor security.
 
+
+
+***
+Bron: HTTP and Forms :: Eloquent JavaScript. (z.d.). eloquentjavascript. Geraadpleegd op 17 februari 2021, van https://eloquentjavascript.net/18_http.html
+
