@@ -8,7 +8,7 @@ ik heb in mijn database 2 collecties gemaakt:
 
 De structuur van de database ziet er als volgende uit:
 
-dit is mijn codes voor het halen van data uit de database 
+dit is mijn codes voor het halen van data uit de database (de foto komt nog niet uit de database)
 
 <img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/databasestructure%20code.png" width="300">
 
