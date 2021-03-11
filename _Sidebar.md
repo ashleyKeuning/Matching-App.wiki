@@ -26,7 +26,7 @@
 - Deploying 
 
 ## Front-end Studies
-- Scope
+- [Scope](https://github.com/ashleyKeuning/Matching-App/wiki/Scope)
 - Context
 - Closure
 - Hoisting 
