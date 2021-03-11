@@ -13,6 +13,7 @@
 
 ## Configuration
 - [Installing the app](https://github.com/ashleyKeuning/Matching-App/wiki/installing-the-app) 
+- Database structure 
 
 
 ## Research 
