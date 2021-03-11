@@ -1,7 +1,4 @@
 ## HTML design 
-**Navigatie boven:**
-* ‘Training feed’ (daar gaat al jouw opgeslagen mensen en je ziet de mensen die jouw geliked hebben, een soort van feed van interacties met jouw profiel)
-* Instellingen
 
 **Navigatie onder:**
 * Aanbevelingen (dagelijkse aanbevelingen ongeveer 3-5 per dag)
