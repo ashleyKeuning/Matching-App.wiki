@@ -60,4 +60,6 @@ console.log(bound.call(window));
 ***
 
 bron: Witkowski, M. (2020, 16 januari). The many faces of `this` in javascript - Pragmatists. Medium. https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e
+
+
 Wikipedia contributors. (2020, 3 april). JavaScript framework. Wikipedia. https://en.wikipedia.org/wiki/JavaScript_framework 
