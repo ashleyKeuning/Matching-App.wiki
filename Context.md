@@ -13,10 +13,15 @@ Context in JavaScript is gerelateerd aan objecten. Het verwijst naar het object 
 
 Wanneer een functie wordt aangeroepen als een methode van een object, wordt dit ingesteld op het object waarop de methode wordt aangeroepen. 
 met dit:
+
 `True` — "We are still in a global context."
+
 `False` — "Function is called as a method of an object."
+
 `True` — "Function is called as a method of an object."
+
 `False` — "Function is called as a method of object y_obj, so this is its context."
+
 
 dit wordt dan in de console.log weergegeven
 
@@ -48,6 +53,7 @@ De" bindmethod" stelt de context permanent in op de opgegeven waarde.
 Na het gebruik van bind, kan je het niet meer veranderen, zelfs door het aanroepen van "call, apply of bind".
 
 `Undefined` — "There is no a variable in document object."
+
 `Undefined` — "There is no a variable in document object. In this situation, call can’t change the context. "
 
 ``` 
