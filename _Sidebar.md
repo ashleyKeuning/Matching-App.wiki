@@ -1,5 +1,5 @@
 # Matching-App
-- [introduction](https://github.com/ashleyKeuning/Matching-App/wiki)
+- [Introduction](https://github.com/ashleyKeuning/Matching-App/wiki)
 
 ## Concept
 - [Concept](https://github.com/ashleyKeuning/Matching-App/wiki/Project:-Tech)
