@@ -23,6 +23,7 @@ De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd
 ## Progressive enhancement in mij project
 
 **ik ben eerst begonnen met het opbouwen van mijn HTML/Handlebars, ik heb de content, foto's en andere elementen in geplaatst**
+
 <img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/pe1.png" width="300">
 <img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/HTML%20code.png" width="300">
 
