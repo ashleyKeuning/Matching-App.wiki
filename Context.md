@@ -40,6 +40,9 @@ _Bij het aanroepen van een functie met behulp van een "punt notatie" zoals in he
 We de macht hebben om het object dat we een specifieke functie willen noemen, expliciet te definiëren. Er zijn een paar voorgedefinieerde methoden die het gedrag van ‘dit’ veranderen, u kunt deze methoden onthouden met de afkorting "call" "apply" en "bind"
 
 #### call
+
+de call methode gebruik je wanneer je een functie wilt aanroepen en deze een specifiek object wilt geven om aan ```this`` toe te wijzen. 
+
 De" bindmethod" stelt de context permanent in op de opgegeven waarde.
 Na het gebruik van bind, kan je het niet meer veranderen, zelfs door het aanroepen van "call, apply of bind".
 
