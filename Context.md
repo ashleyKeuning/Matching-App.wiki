@@ -47,7 +47,7 @@ de call methode gebruik je wanneer je een functie wilt aanroepen en deze een spe
 var sayName = () ={
  console.log(‘My name is ’ + this.name);
 });
-var Ashleyy = {
+var Ashley = {
 name: ‘Ashley’, 
 age: 18
 };
