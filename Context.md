@@ -47,7 +47,7 @@ de call methode gebruik je wanneer je een functie wilt aanroepen en deze een spe
 var sayName = () ={
  console.log(‘My name is ’ + this.name);
 });
-var stacey = {
+var Ashleyy = {
 name: ‘Ashley’, 
 age: 18
 };
@@ -56,7 +56,7 @@ age: 18
 wanneer de call opdracht geven aan de sayName functie, wordt dat als volgende gedaan
 
 ``` bash
-sayName.call(stacey)
+sayName.call(Ashley)
 ```
 
 de uitkomst is dan **"my name is Ashley"**
