@@ -1,6 +1,6 @@
 # context 
 
-## Wat is context?
+# Wat is context?
 Als je veel JS-frameworks ("A JavaScript framework is an application framework written in JavaScript") gebruikt is het handig om ```this``` dit als een soort snelkoppeling of een referentie te gebruiken. 
 ```this``` is gerelateerd naar een object dat er op dat moment wordt uitgevoerd het in een context.
 
@@ -15,7 +15,7 @@ als je binnen een functie het volgende zou zeggen: ```this.bioText```, wordt er 
 ### global context 
 Buiten elke functie in een "global execution context" verwijst dit naar de globale context.
 
-## Hoe word context gebruikt?
+# Hoe word context gebruikt?
 
 ``` bash
 function show() { 
@@ -36,27 +36,50 @@ dog.talk()
 _Bij het aanroepen van een functie met behulp van een "punt notatie" zoals in het laatste voorbeeld hierboven, verwijst ‘dit’ naar alles aan de linkerkant van de punt._
 
 
-### Explicit binding
+## Explicit binding
 We de macht hebben om het object dat we een specifieke functie willen noemen, expliciet te definiëren. Er zijn een paar voorgedefinieerde methoden die het gedrag van ‘dit’ veranderen, u kunt deze methoden onthouden met de afkorting "call" "apply" en "bind"
 
-#### call
+### **Call methode**
 
-de call methode gebruik je wanneer je een functie wilt aanroepen en deze een specifiek object wilt geven om aan ```this`` toe te wijzen. 
+de call methode gebruik je wanneer je een functie wilt aanroepen en deze een specifiek object wilt geven om aan ```this``` toe te wijzen. 
 
-De" bindmethod" stelt de context permanent in op de opgegeven waarde.
-Na het gebruik van bind, kan je het niet meer veranderen, zelfs door het aanroepen van "call, apply of bind".
+``` bash
+var sayName = () ={
+ console.log(‘My name is ’ + this.name);
+});
+var stacey = {
+name: ‘Ashley’, 
+age: 18
+};
+```
 
-`Undefined` — "There is no a variable in document object."
+wanneer de call opdracht geven aan de sayName functie, wordt dat als volgende gedaan
 
-`Undefined` — "There is no a variable in document object. In this situation, call can’t change the context. "
+``` bash
+sayName.call(stacey)
+```
 
-``` 
-bash
-console.log(bound()); 
-// => undefined
-console.log(bound.call(window)); 
-// => undefined
-``` 
+de uitkomst is dan **"my name is Ashley"**
+
+### **Apply methode**
+
+De apply-methode werkt op een vergelijkbare manier als ‘call’, maar we kunnen een verzameling of reeks argumenten doorgeven.
+de code hieronder functioneert als volgt:
+de functie neemt een array als argument op en retourneert ‘Ik ken JavaScript, Ruby en Python’.
+
+``` bash
+var sayName = function(lang1, lang2, lang3) {
+ console.log(‘I know ’ + lang1 + ‘ , ’+  lang2 + ‘ and  ’+ lang3‘.’);
+};
+var languages = [‘JavaScript’, ‘Ruby’, ‘Python’]
+sayName.apply(languages)
+```
+
+### **Bind methode**
+
+de bind methode retourneert een nieuwe functie die we later weer kunnen aanroepen, in plaats van de oorspronkelijke functie aan te roepen. Als we de functie later noemen, is het nog steeds "gebonden" aan het object dat we als argument hebben doorgegeven.
+
+
 ***
 ### function context 
 
