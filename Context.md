@@ -65,7 +65,7 @@ de uitkomst is dan **"my name is Ashley"**
 
 De apply-methode werkt op een vergelijkbare manier als ‘call’, maar we kunnen een verzameling of reeks argumenten doorgeven.
 de code hieronder functioneert als volgt:
-de functie neemt een array als argument op en retourneert ‘Ik ken JavaScript, Ruby en Python’.
+de functie neemt een array als argument op en zegt dan ‘Ik ken JavaScript, Ruby en Python’.
 
 ``` bash
 var sayName = function(lang1, lang2, lang3) {
