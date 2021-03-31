@@ -33,7 +33,7 @@ voorbeeld
 // de codes hier werken niet met de variabele myName
 
 function myFunction() {
-  var myName = "Ashley";
+  var myName = "Ashley"; //Hier zie je dat de variabele in de functie is gedeclareert
 
   // de codes hier werken wel met de variabele myName
 
