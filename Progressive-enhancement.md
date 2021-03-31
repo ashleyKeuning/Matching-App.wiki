@@ -23,17 +23,17 @@ De voorkeuren van de webbrowser van de eindgebruiker worden gerespecteerd
 ## Progressive enhancement in mij project
 
 **ik ben eerst begonnen met het opbouwen van mijn HTML/Handlebars, ik heb de content, foto's en andere elementen in geplaatst**
-<img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/HTML.png" width="300">
+<img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/pe1.png" width="300">
 <img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/HTML%20code.png" width="300">
 
 **daarna ben ik de HTML gaan stijlen met css, ik heb het vorming en kleuring gegeven.**
 
-<img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/CSS.png" width="300">
+<img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/pe2.png" width="300">
 <img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/CSS%20code.png" width="300">
 
 **ik heb ook een extra interactie toegevoegd met javascript door een progressive disclosure optie in te zetten, voor wanneer de gebruiker meer informatie wilt over dat profiel.**
 
-<img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/Javascript.png" width="300">
+<img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/pe3.png" width="300">
 <img src="https://github.com/ashleyKeuning/Matching-App/blob/main/Images%20voor%20Wiki/Javascript%20code.png" width="300">
 
 Mijn [plan](https://github.com/ashleyKeuning/Matching-App/wiki/Frontend---Plan-van-aanpak) van aanpak met de progressive enhancement methode 
