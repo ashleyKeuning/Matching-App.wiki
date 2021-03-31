@@ -42,6 +42,8 @@ function myFunction() {
 
 ***
 
+### bronnen
+
 Dani Krossing. (z.d.). 16: JavaScript Scopes | Local Scope and Global Scope in JavaScript | JavaScript Tutorial | mmtuts. YouTube. https://www.youtube.com/watch?v=hTU1OSbnov8 
 
 Rascia, T. (2021, 11 maart). Understanding Variables, Scope, and Hoisting in JavaScript. DigitalOcean. https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript 
