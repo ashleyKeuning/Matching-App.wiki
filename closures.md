@@ -1,4 +1,4 @@
-# closures
+# Closures
 
 ## Wat zijn closures?
 
