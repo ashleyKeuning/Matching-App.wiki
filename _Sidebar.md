@@ -26,7 +26,7 @@
 ## Front-end Studies
 - [Scope](https://github.com/ashleyKeuning/Matching-App/wiki/Scope)
 - [Context](https://github.com/ashleyKeuning/Matching-App/wiki/Context)
-- [Closure](https://github.com/ashleyKeuning/Matching-App/wiki/closure)
+- [Closures](https://github.com/ashleyKeuning/Matching-App/wiki/closures)
 - [Hoisting](https://github.com/ashleyKeuning/Matching-App/wiki/Hoisting)
 - [Progressive enhancement](https://github.com/ashleyKeuning/Matching-App/wiki/Progressive-enhancement)
 
