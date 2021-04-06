@@ -8,7 +8,7 @@ _Een closure geeft toegang tot de outer function’s scope van een inner functio
 
 In JavaScript worden closures gemaakt elke keer dat een functie wordt gemaakt, tijdens het maken van een functie, Bij de andere codeer talen is dit dus niet mogelijk om variables buiten een functie te gebruiken binnen de functie, bij javascript kan dit dus wel met closures.
 
-## hoe worden closures gebruikt?
+## Hoe worden closures gebruikt?
 
 ``` bash
 let myName = ‘Ashley’
